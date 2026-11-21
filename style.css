@@ -59,7 +59,7 @@ header {
 }
 
 .tagline {
-    font-size: 26px;
+    font-size: 12px;
     font-weight: 700;
     color: var(--purple);
     margin-top: 2px;
@@ -378,5 +378,5 @@ strong {
     body { font-size: 17px; }
     .container { padding: 40px 20px 80px; }
     .site-title { font-size: 34px; }
-    .tagline { font-size: 22px; }
+    .tagline { font-size: 19px; }
 }
